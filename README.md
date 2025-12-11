@@ -1,1 +1,3 @@
 # music_genre_project
+
+This is a project that aims to scrape a variety of resources to build a view of lyrical content of the most streamed songs on Spotify. While I have not moved forward with this as of recent, I gained a lot of experience using the Wikipedia API in python as well as optimizing batch requests through this project. I will most likely not continue building upon this given the legal ramifications of scraping full lyrical content from songs. If I do continue this, I will be looking into the Million Song Dataset (MSD) utilized by Musixmatch that has bag of word data on lyrical content of songs.
